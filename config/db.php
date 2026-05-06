@@ -5,7 +5,7 @@ set the default fetch mode to associative arrays. -->
 $host = "localhost";
 $dbname = "snickr";
 $user = "postgres";
-$password = "1249521062";
+$password = $DB_password;
 
 try {
     $pdo = new PDO(
